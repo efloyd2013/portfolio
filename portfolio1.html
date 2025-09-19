@@ -1,0 +1,130 @@
+<!doctype html>
+<html><head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Yesteryear&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } @font-face {
+        font-family: Candara;
+        src: url("Candara.ttf");
+    } h1 {
+        font: 70pt/1.4em Yesteryear;
+        text-align: center;
+        text-shadow: 1px 2px 3px rgba(210,180,140);
+        margin: 24px 0;
+    } h2 {
+        font: bold 18pt/1.4em Candara, serif;
+        text-align: center;
+        margin: 24px 0;
+    } p {
+        font: 14pt/1.4em Candara;
+        width: 768px;
+        margin: 24px auto;
+    } #textbox {
+        width: 1024px;
+        height: 512px;
+        margin: 0 auto;
+        background-color:antiquewhite;
+        box-shadow: 2px 3px 6px gainsboro;
+        border: 1px solid gainsboro;
+        display: flex;
+        justify-content: center;
+    } figure {
+        margin: 24px;
+    } img, .zoom {
+        width: 200px;
+        height: 200px;
+        border: 1px solid pink;
+        box-shadow: 2px 3px 6px gray;
+        transition: transform 0.5s;
+    } figcaption {
+        font: 12pt/1.4em Candara;
+        margin-top: 3px;
+    } .zoom {
+        background: url("thumb-img.2");
+        background-size: 100%;
+        background-position: center;
+    } img:hover {
+        transform: scale(1.03);
+        transition: transform 0.5s;
+    } .zoom:hover {
+        background-size: 105%;
+        transition: background-size 0.5s;
+    } li {
+        width: 175px;
+        height: 50px;
+        background: pink;
+        border-radius: 12px;
+        list-style: none;
+        font: 14pt/2.6em Candara;
+        text-align: center; 
+        margin: 24px auto;
+    } li:hover {
+        background-color: palevioletred;
+        transition: background 0.5s;
+    } a {
+        color: black;
+        text-decoration: none;
+    } .icon {
+        width: 96px;
+        height: 96px;
+        display: block;
+        margin: 0 auto;
+        border: none;
+        box-shadow: none;
+    } .icon:hover {
+        transform: none;
+        background: rgba(255,179,207,1.00);
+        transition: background 0.5s;
+    }
+</style>
+</head>
+
+<body>
+	<h1>Digital Portfolio</h1>
+    <a href="index3.html"><li>Home</li>
+    </a>
+    <div id="textbox">
+        <!-- img 1 photo -->
+        <figure>
+          <a href="img1.jpg">
+            <img src="img1.jpg" />	
+            </a>
+            <figcaption>
+            Digital Portrait of a model('23)
+            </figcaption>
+        </figure>
+		<figure>
+          <a href="img5.jpg">
+            <img src="img5.jpg" />	
+            </a>
+            <figcaption>
+            Digital Portrait of a model('23)
+            </figcaption>
+        </figure>
+        <figure>
+          <a href="img2.jpg">
+			<img src="img2.jpg">
+            </a>
+            <figcaption>
+            Digital Portrait of a model ('23)
+            </figcaption>
+        </figure>
+		<figure>
+          <a href="img3.jpg">
+			<img src="img3.jpg">
+            </a>
+            <figcaption>
+            Digital portrait of a model ('24)
+            </figcaption>
+        </figure>
+	
+    </div>
+    <h2>Insight</h2>
+    <p>Digital art has emerged as one of the most influential forces in contemporary visual culture, reshaping how art is created, shared, and experienced. With the rise of digital tools, platforms, and technologies, artists are no longer confined to traditional materials or physical spaces. Instead, they can explore limitless creative possibilities, reach global audiences instantly, and even redefine concepts of ownership and value through innovations like NFTs. From entertainment and advertising to education and social commentary, digital art permeates nearly every aspect of modern life, making it a powerful driver of cultural expression and technological advancement.</p>
+    
+</body>
+</html>
